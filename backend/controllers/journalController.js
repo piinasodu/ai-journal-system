@@ -1,6 +1,6 @@
 import db from "../db/database.js";
-import db from "../db/database.js";
-import { analyzeJournal } from "../services/llmService.js";
+
+import { analyzeJournal } from "../services/llmServices.js";
 
 export const getInsights = (req, res) => {
   const { userId } = req.params;
@@ -184,18 +184,4 @@ export const analyzeEntry = async (req, res) => {
   }
 };
 
-exports.createEntry = (req, res) => {
-  res.json({ message: "Create journal endpoint" });
-};
 
-exports.getEntries = (req, res) => {
-  res.json({ message: "Get entries endpoint" });
-};
-
-exports.analyzeEntry = (req, res) => {
-  res.json({ message: "Analyze endpoint" });
-};
-
-exports.getInsights = (req, res) => {
-  res.json({ message: "Insights endpoint" });
-};

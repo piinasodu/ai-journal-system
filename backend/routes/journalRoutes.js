@@ -12,5 +12,5 @@ router.post("/", createEntry);
 router.get("/:userId", getEntries);
 router.post("/analyze", analyzeEntry);
 router.get("/insights/:userId", getInsights);
-
-export default router;
+// At the bottom of routes/journalRoutes.js
+module.exports = router; 
